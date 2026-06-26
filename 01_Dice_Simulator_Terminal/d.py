@@ -1,5 +1,12 @@
 import random
 
+print('''
+      This is a Rolling Dice Simulator.
+      You can roll the dice by pressing the 'Enter' key.
+      ''')
+
+game = input("Press 'Enter' to roll the dice: ")
+
 number = random.randint(1, 6)
 
 if number == 1:
